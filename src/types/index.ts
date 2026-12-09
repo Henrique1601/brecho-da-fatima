@@ -3,7 +3,7 @@ export interface Product {
   title: string;
   price: number;
   originalPrice?: number;
-  category: 'feminino' | 'masculino' | 'calcados' | 'acessorios' | 'vintage' | 'infantil';
+  category: 'feminino' | 'masculino' | 'calcados' | 'acessorios' | 'relogios' | 'vintage' | 'infantil';
   size: string; // PP, P, M, G, GG, 38, 40, 42, etc.
   condition: 'Novo com Etiqueta' | 'Excelente estado (Como Novo)' | 'Ótimo estado' | 'Bom estado vintage';
   description: string;

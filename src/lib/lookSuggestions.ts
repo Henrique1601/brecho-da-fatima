@@ -35,6 +35,14 @@ export function generateLookSuggestions({
     ];
   }
 
+  if (lowerTitle.includes("relógio") || lowerTitle.includes("relogio") || lowerCategory === "relogios") {
+    return [
+      `Clássico Urbano: combine com camisa de linho ou alfaiataria leve e pulseira discreta no mesmo tom metálico${colorHint}.`,
+      `Casual do Dia a Dia: use com camiseta básica, jeans reto e tênis limpo para dar um toque sofisticado ao look.`,
+      `Noite & Eventos: destaque o mostrador com peças em tons neutros (preto, marinho ou off-white) e mangas levemente dobradas.`
+    ];
+  }
+
   if (lowerTitle.includes("bolsa") || lowerCategory === "acessorios") {
     return [
       `Destaque no Neutro: use como ponto focal com look monocromático off-white, bege ou preto${colorHint}.`,

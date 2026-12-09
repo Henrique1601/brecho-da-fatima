@@ -381,6 +381,7 @@ Tamanho: ${size}. Higienizada e pronta para usar! Entre em contato no WhatsApp p
                 <option value="masculino">Masculino</option>
                 <option value="vintage">Vintage & Raros</option>
                 <option value="calcados">Calçados</option>
+                <option value="relogios">Relógios</option>
                 <option value="acessorios">Acessórios / Bolsas</option>
                 <option value="infantil">Infantil</option>
               </select>

@@ -9,6 +9,7 @@ const VALID_CATEGORIES: ReadonlySet<Product["category"]> = new Set([
   "feminino",
   "masculino",
   "calcados",
+  "relogios",
   "acessorios",
   "vintage",
   "infantil",

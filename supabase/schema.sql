@@ -8,7 +8,7 @@ create table if not exists public.products (
   price numeric(10, 2) not null check (price >= 0),
   original_price numeric(10, 2) check (original_price is null or original_price >= 0),
   category text not null check (
-    category in ('feminino', 'masculino', 'calcados', 'acessorios', 'vintage', 'infantil')
+    category in ('feminino', 'masculino', 'calcados', 'acessorios', 'relogios', 'vintage', 'infantil')
   ),
   size text not null,
   condition text not null check (
@@ -26,12 +26,15 @@ create table if not exists public.products (
   images text[] not null default '{}',
   created_at timestamptz not null default now(),
   tags text[] not null default '{}',
-  highlight boolean not null default false
+  highlight boolean not null default false,
+  whatsapp_message_id text,
+  source text not null default 'web'
 );
 
 create index if not exists idx_products_status on public.products (status);
 create index if not exists idx_products_category on public.products (category);
 create index if not exists idx_products_created_at on public.products (created_at desc);
+create index if not exists idx_products_whatsapp_msg on public.products (whatsapp_message_id) where whatsapp_message_id is not null;
 
 -- 2. Row Level Security (RLS)
 alter table public.products enable row level security;

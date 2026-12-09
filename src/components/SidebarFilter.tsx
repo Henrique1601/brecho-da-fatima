@@ -36,6 +36,7 @@ const CATEGORIES = [
   { id: "masculino", label: "Masculino", emoji: "👕" },
   { id: "vintage", label: "Vintage & Raros", emoji: "🕰️" },
   { id: "calcados", label: "Calçados & Tênis", emoji: "👟" },
+  { id: "relogios", label: "Relógios", emoji: "⌚" },
   { id: "acessorios", label: "Bolsas & Acessórios", emoji: "👜" },
   { id: "infantil", label: "Infantil", emoji: "🧸" }
 ];

@@ -34,8 +34,10 @@ O **Brechó da Fátima** é um marketplace desenvolvido com estética e experiê
 * 🏷️ **Controle de Peça Vendida (`Vendido ✓` / `Disponível`):** Permite alternar o status instantaneamente. Peças vendidas exibem selo exclusivo e desabilitam botões de compra.
 * 🤖 **Drag & Drop com IA de Catalogação:** Arraste de fotos com geração automática de títulos persuasivos, descrição, estado de conservação e hashtags para redes sociais.
 * 📲 **Conexão com Buffer para Instagram:** Agendamento rápido de postagens e stories para o [@brechodafatimaa](https://www.instagram.com/brechodafatimaa?obrf=aHg0d2J1NHlucHhv).
+* 🎙️ **Automação via WhatsApp Cloud API (`/api/whatsapp/webhook`):** Recebe foto + áudio da loja, extrai dados via **Gemini 2.5 Flash**, roteia roupas para *Virtual Try-On* (`fal.ai`) e relógios/calçados/acessórios para estúdio/fundo limpo, salva no Supabase e devolve legenda pronta para encaminhar. Responder *"vendido"* dá baixa automática no site.
+* 🖨️ **Etiqueta QR Code & PWA:** Geração de etiquetas imprimíveis com QR Code apontando para `/?peca=<id>`, Dark/Light Mode e suporte instalável (PWA).
 * 📍 **Localização Física & Rotas:** Mapa interativo em Santos/SP com atalhos de 1 toque para **Google Maps**, **Waze** e solicitação de viagem no **Uber**.
-* 🔐 **Segurança com PIN:** Proteção por senha (`1313`) para operações administrativas (cadastro de peças e marcação de vendido).
+* 🔐 **Segurança com PIN:** Proteção por senha (`1313`) para operações administrativas (cadastro, edição, exclusão e marcação de vendido).
 
 ---
 
